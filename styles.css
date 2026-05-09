@@ -1,0 +1,22 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100dvh;
+    width: 100dvw;
+    margin: 0;
+    transition: 500ms;
+}
+
+.dark-mode {
+    background-color: rgb(20, 20, 20);
+    color: rgb(240, 240, 240);
+}
+
+button:hover {
+    cursor: pointer;
+    transform: scale(120%);
+    transition: 300ms;
+}
